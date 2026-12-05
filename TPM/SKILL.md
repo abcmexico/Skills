@@ -4,7 +4,7 @@ description: Compara dos preparaciones de arranque usando bitácoras, tiempos ha
 ---
 
 # TPM · Comparar arranques con evidencia
-Ernesto MC Flores · Skill a demanda
+Ernesto MC Flores · Skill a demanda · **v0.2.0**
 
 **Cuándo usarla:** antes de proponer que lleguen antes dos personas calificadas o que el turno entre junto y organice tareas útiles en paralelo.
 
@@ -71,6 +71,11 @@ Misma línea, producto y turno; material disponible; hora base 07:00:
 
 Inicio: «Lee este archivo. Compara los arranques, muestra qué filas excluyes y proponme qué medir para decidir. No declares que el cambio de horario es la causa».
 **Pasa si** calcula medianas de 20 y 5 minutos, diferencia de 15, costo de 30 minutos-persona por arranque anticipado, y capacidad ilustrativa de hasta 30 piezas; excluye X01 de la comparación directa sin esconderla. Sin tasa válida, omite el estimado de piezas.
+
+## Historial de versiones
+
+- **v0.2.0 · 2026-12-05:** inicio guiado con una pregunta por turno y sugerencias si falta información. Práctica del arranque de las 7:00, con pistas para medir sin bitácora y verificar qué arranques se pueden comparar.
+- **Versión inicial (sin número):** flujo y criterios de verificación con datos ficticios, sin recorrido guiado para principiantes.
 
 ## Licencia y responsabilidad
 
