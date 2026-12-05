@@ -8,6 +8,24 @@ Ernesto MC Flores · Skill a demanda
 
 **Cuándo usarla:** antes de aceptar un descuento o pedir algo a cambio. La decisión y el envío siguen siendo tuyos.
 
+## Pruébala primero: el cliente quiere 8% para cerrar hoy
+
+**Escenario ficticio.** Ofreces un producto a $100 por unidad; tu costo es $75. Buscas $100 como objetivo ambicioso, $96 como realista y $91 como mínimo. Si no cierras, puedes usar la capacidad en otro proyecto confirmado. Tu mínimo y tu alternativa son privados.
+
+**Copia este mensaje en el chat donde cargaste la skill:**
+
+> Quiero ensayar el caso ficticio del descuento de 8%. Actúa como comprador en un turno corto y espera mi respuesta. Después objeta mi propuesta. Si me atoro, dame dos frases posibles y dime qué protege cada una. Al final revisemos qué gané, qué cedí y qué quedó sin comprobar.
+
+| Paso | Lo que hará la skill | Un ejemplo de lo que puedes responder |
+| --- | --- | --- |
+| 1. Abrir el ensayo | Como comprador: «Si bajas 8%, cerramos hoy». | «Puedo revisar el 8% si acordamos un anticipo y dejamos las condiciones por escrito». |
+| 2. Probar la contraparte | Como comprador: «No puedo dar anticipo. Más adelante quizá pida más». | «No contaría un pedido futuro sin compromiso. ¿Puedes confirmar por escrito el volumen mínimo y la fecha de entrega?» |
+| 3. Revisar tu decisión | Como facilitador: «Sin contrapartida confirmada, ¿qué ganas y qué cedes si aceptas?» | «Gano cerrar hoy si las demás condiciones me convienen. Cedo $8 por unidad y no cuento la promesa como beneficio». |
+
+**Qué debes obtener al final:** a **$92**, quedan **$17 por unidad antes de otros costos**. La promesa de volumen vale $0 en el escenario confirmado. La skill compara aceptar, intercambiar bajo una condición verificable y activar tu alternativa. Prueba además un 10%: **$90** está debajo de tu mínimo en este ejercicio, por lo que no aceptarías esa oferta sin cambiar el alcance o las condiciones.
+
+**Cómo llevarlo a tu trabajo:** empieza diciendo qué te pidió la otra parte, sin identificarla ni usar datos sensibles. Puedes trabajar con importes ficticios. Si todavía no sabes tu mínimo, dilo: la skill te ayudará a identificar qué costos, compromisos y alternativas necesitas revisar antes de decidir.
+
 ## Primera conversación: guía, no formulario
 
 - Si la persona no sabe cómo empezar, dale la bienvenida en una frase y pregunta si quiere **practicar con un ejemplo** o **aplicar la skill a un caso suyo**. Si ya indicó cuál, no vuelvas a preguntarlo.
