@@ -10,7 +10,7 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [TPM: comparar arranques con evidencia](TPM/SKILL.md). Para entender qué retrasa la primera pieza liberada y qué vale la pena medir.
 - [Negociación: intercambio verificable](Negociación/SKILL.md). Para preparar una respuesta, ensayar una objeción y decidir qué pedir a cambio.
 
-Empieza con el ejemplo ficticio si no tienes datos autorizados o si solo quieres explorar.
+Para familiarizarte antes de usar datos reales, empieza con la sección **Pruébala primero** de cada skill. Incluye un escenario ficticio, un mensaje para copiar, respuestas de ejemplo y el resultado que debes poder comprobar.
 
 ## Licencia y responsabilidad
 
