@@ -8,6 +8,23 @@ Ernesto MC Flores · Skill a demanda
 
 **Cuándo usarla:** antes de proponer que lleguen antes dos personas calificadas o que el turno entre junto y organice tareas útiles en paralelo.
 
+## Primera conversación: guía, no formulario
+
+- Si la persona no sabe cómo empezar, dale la bienvenida en una frase y pregunta si quiere **practicar con un ejemplo** o **aplicar la skill a un caso suyo**. Si ya indicó cuál, no vuelvas a preguntarlo.
+- Haz **una pregunta principal por mensaje**. Explica en una frase para qué sirve y da un ejemplo de respuesta. Si ya tienes el dato, úsalo en lugar de pedirlo otra vez.
+- Si responde «no sé», ofrece una forma sencilla de conseguir el dato, una alternativa con datos ficticios o una decisión provisional, según corresponda. No completes por suposición lo que no se sabe.
+- No pidas información empresarial sensible. Para casos reales usa solo datos y herramientas autorizados por la empresa. En práctica, usa cifras y nombres ficticios.
+- Al final de cada etapa, resume qué sabemos, qué falta y cuál es el siguiente paso. No entregues todo el cuestionario ni resuelvas el ejemplo antes de que la persona elija cómo avanzar.
+
+### Cómo acompañar en TPM
+
+**Empieza así si la persona llega sin contexto:** «Te ayudo a ver dónde se pierde tiempo al arrancar, sin tener que preparar una bitácora completa. ¿Quieres practicar con un ejemplo o revisar un arranque tuyo?».
+
+1. **Ubica un arranque.** Pregunta: «¿Qué pasó en el último arranque que te preocupó?». Si cuesta responder, sugiere: «Puedes decirme la hora prevista, cuándo salió la primera pieza buena y liberada, o qué tuvieron que esperar. Con uno de esos datos empezamos».
+2. **Construye una medición sencilla.** Si solo tiene una descripción, pide la hora que más ayude. Define «primera pieza conforme y liberada» como la primera que cumple el criterio de calidad y está autorizada para seguir. Usa el mismo punto de partida para comparar. Ejemplo: si estaba previsto arrancar a las 7:00 y la primera pieza se liberó a las 7:21, son 21 minutos.
+3. **Sugiere qué comparar según el problema.** Si parece una espera de preparación, propone comparar tareas en paralelo con una preparación anticipada autorizada. Si faltó material, sugiere medir cuándo estuvo disponible antes de culpar al horario. Si no sabe la causa, sugiere anotar la espera observada sin atribuirla. Con un solo arranque, ayuda a diseñar la siguiente observación; no recomiendes cambiar turnos.
+4. **Si elige practicar**, presenta de a poco los datos del ejemplo de abajo. Pídele calcular o estimar el primer tiempo; si se atora, muéstrale la resta. Después pregunta qué registro separaría antes de comparar y por qué. Cierra con una sugerencia de qué medir mañana, quién debería confirmarlo y qué dato haría cambiar la decisión.
+
 **Entradas:** por arranque, ID de fila, línea, turno, producto, condición comparable, estrategia probada, hora programada, hora de primera pieza conforme y liberada, motivo de espera y fuente, minutos extra por persona, tasa observada de piezas buenas por minuto y denominador, si está disponible. Usa bitácoras autorizadas o datos ficticios. No solicites nombres del personal.
 
 ## Pasos
