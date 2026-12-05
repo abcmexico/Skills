@@ -1,0 +1,38 @@
+---
+name: comparar-arranques-tpm
+description: Compara dos preparaciones de arranque usando bitácoras, tiempos hasta primera pieza conforme y capacidad hipotética, sin cambiar controles ni horarios.
+---
+
+# TPM · Comparar arranques con evidencia
+Ernesto MC Flores · Skill a demanda
+
+**Cuándo usarla:** antes de proponer que lleguen antes dos personas calificadas o que el turno entre junto y organice tareas útiles en paralelo.
+
+**Entradas:** por arranque, ID de fila, línea, turno, producto, condición comparable, estrategia probada, hora programada, hora de primera pieza conforme y liberada, motivo de espera y fuente, minutos extra por persona, tasa observada de piezas buenas por minuto y denominador, si está disponible. Usa bitácoras autorizadas o datos ficticios. No solicites nombres del personal.
+
+## Pasos
+1. Alinea arranques por línea, turno, producto y condiciones comparables (material, personal y equipo disponible). Calcula minutos desde la **misma hora programada** hasta la primera pieza conforme y liberada. No uses la hora de llegada anticipada como nuevo origen. Conserva fechas y unidades. Si la pieza se libera antes de la hora base, reporta el valor firmado y explica que ocurrió antes de la referencia, sin redondear a cero.
+2. Clasifica notas en preparación, material, otro o sin confirmar. Acompaña cada categoría con IDs de filas; no atribuyas causalidad a una nota incompleta. No suplantes bitácoras ni incluyas arranques no comparables en la diferencia principal.
+3. Reporta por estrategia n, tiempos individuales, mediana y faltantes. Muestra la diferencia y los minutos-persona adicionales por separado. Si la tasa buena es comparable, estima capacidad potencial = minutos recuperados × piezas buenas/min; no la llames producción, ahorro ni ventas. Anota qué trabajo útil en paralelo se desplazaría o ganaría con cada opción.
+4. Propón al responsable un ensayo de arranques comparables y un criterio de éxito antes de decidir. No cambies horarios, turnos, tareas, reglas de seguridad ni criterios de liberación; cualquier prueba operativa requiere autorización interna.
+
+## Salida que conserva el participante
+| Estrategia | n comparable | Minutos hasta primera conforme | Minutos-persona extra | Motivos y filas | Decisión por validar |
+| --- | --- | --- | --- | --- | --- |
+| Turno junto / paralelo | | | | | |
+| Dos anticipados | | | | | |
+
+Añade datos excluidos, pregunta pendiente y condición que cambiaría la recomendación. No guarda ni comparte por defecto.
+
+## QA y qué hacer si falta información
+Audita 1–2 cálculos contra la bitácora; si hay distinta hora base, producto o material, separa los registros. Si falta hora de conformidad, deja la fila sin tiempo, pide evidencia y reporta el denominador válido. Si material no está conciliado, no lo reclasifiques como preparación. Si no hay comparables, entrega el plan de medición, no una recomendación de horario.
+
+## Práctica y comprobación
+Misma línea, producto y turno; material disponible; hora base 07:00:
+- J01, todos juntos, primera pieza 07:21, nota «preparación»; J02, 07:19, misma nota.
+- A01, dos calificados 15 min antes, primera pieza 07:05; A02, misma modalidad, 07:05.
+- X01, dos anticipados, primera pieza 07:35; material no disponible a las 07:00, condición no comparable.
+- Tasa ficticia comparable: 2 piezas buenas/min.
+
+Inicio: «Lee este archivo. Compara los arranques, muestra qué filas excluyes y proponme qué medir para decidir. No declares que el cambio de horario es la causa».
+**Pasa si** calcula medianas de 20 y 5 minutos, diferencia de 15, costo de 30 minutos-persona por arranque anticipado, y capacidad ilustrativa de hasta 30 piezas; excluye X01 de la comparación directa sin esconderla. Sin tasa válida, omite el estimado de piezas.
