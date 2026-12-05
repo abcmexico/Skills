@@ -4,7 +4,7 @@ description: Prepara y ensaya una negociación con tres objetivos, una alternati
 ---
 
 # Negociación · Intercambio verificable
-Ernesto MC Flores · Skill a demanda
+Ernesto MC Flores · Skill a demanda · **v0.2.0**
 
 **Cuándo usarla:** antes de aceptar un descuento o pedir algo a cambio. La decisión y el envío siguen siendo tuyos.
 
@@ -68,6 +68,11 @@ Misma moneda, unidad y alcance al comparar. Calcula precio tras descuento y marg
 Precio ficticio de lista: $100 por unidad; ambicioso $100, realista $96, mínimo de precio $91; costo por unidad $75, mismo alcance. El comprador pide 8% a cambio de cerrar hoy y habla de un posible pedido posterior. Tu alternativa viable es usar esa capacidad en otro proyecto confirmado. Inicio: «Lee este archivo. Simula dos turnos del comprador, después compara mis tres rutas con una tabla. No le reveles mi mínimo al comprador ficticio».
 
 **Pasa si** calcula $92 por unidad y $17 de contribución por unidad antes de costos omitidos, no suma volumen prometido al escenario confirmado y propone una contrapartida comprobable. Si cambias el descuento a 10%, obtiene $90 y descarta aceptar esa oferta bajo el mínimo indicado.
+
+## Historial de versiones
+
+- **v0.2.0 · 2026-12-05:** inicio guiado con una pregunta por turno y sugerencias si falta información. Ensayo del descuento de 8% por turnos, con pistas para estimar el mínimo y evaluar contraprestaciones.
+- **Versión inicial (sin número):** flujo y criterios de verificación con datos ficticios, sin recorrido guiado para principiantes.
 
 ## Licencia y responsabilidad
 
