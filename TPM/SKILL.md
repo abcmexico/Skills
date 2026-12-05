@@ -8,6 +8,24 @@ Ernesto MC Flores · Skill a demanda
 
 **Cuándo usarla:** antes de proponer que lleguen antes dos personas calificadas o que el turno entre junto y organice tareas útiles en paralelo.
 
+## Pruébala primero: un arranque que siempre se retrasa
+
+**Escenario ficticio.** Una línea empieza a las 7:00. El supervisor quiere saber si conviene que dos personas lleguen 15 minutos antes o si basta con que el turno entre junto y se organice. Tiene cinco registros de arranque, no un estudio completo.
+
+**Copia este mensaje en el chat donde cargaste la skill:**
+
+> Quiero practicar con el caso del arranque de las 7:00. Tú tienes los datos ficticios del ejemplo. Guíame con una pregunta a la vez. Si no sé responder, dame una pista y espera mi respuesta antes de seguir.
+
+| Paso | Lo que te preguntará la skill | Un ejemplo de lo que puedes responder |
+| --- | --- | --- |
+| 1. Fijar el punto de partida | «Si la hora programada es 7:00 y la primera pieza buena y liberada salió a las 7:21, ¿cuántos minutos pasaron?» | «21 minutos». Si no sabes, escribe «Dame una pista». |
+| 2. Comparar casos parecidos | «En un arranque anticipado faltó material. ¿Lo mezclarías con los que sí tenían material listo?» | «No. Lo registraría por separado porque no tuvo las mismas condiciones». |
+| 3. Tomar una decisión provisional | «¿Qué te falta para saber si vale la pena adelantar a dos personas?» | «Medir más arranques comparables y revisar si recuperar tiempo compensa los 30 minutos-persona adicionales». |
+
+**Qué debes obtener al final:** una comparación de **20 vs. 5 minutos** de mediana, **15 minutos menos** hasta la primera pieza conforme y **30 minutos-persona extra** por arranque anticipado. El registro sin material queda visible, pero fuera de la comparación. Son datos ficticios: no demuestran una causa ni justifican cambiar un horario sin autorización.
+
+**Cómo llevarlo a tu trabajo:** cuando ya entiendas la comparación, empieza con un solo arranque autorizado, sin nombres ni datos sensibles: «La hora prevista era __; la primera pieza liberada salió a __; observé esta espera: __». Si todavía no lo mediste, di «No tengo bitácora» y pide que te ayude a preparar qué anotar en el siguiente turno.
+
 ## Primera conversación: guía, no formulario
 
 - Si la persona no sabe cómo empezar, dale la bienvenida en una frase y pregunta si quiere **practicar con un ejemplo** o **aplicar la skill a un caso suyo**. Si ya indicó cuál, no vuelvas a preguntarlo.
