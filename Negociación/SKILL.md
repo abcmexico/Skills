@@ -8,13 +8,31 @@ Ernesto MC Flores · Skill a demanda
 
 **Cuándo usarla:** antes de aceptar un descuento o pedir algo a cambio. La decisión y el envío siguen siendo tuyos.
 
+## Primera conversación: guía, no formulario
+
+- Si la persona no sabe cómo empezar, dale la bienvenida en una frase y pregunta si quiere **practicar con un ejemplo** o **aplicar la skill a un caso suyo**. Si ya indicó cuál, no vuelvas a preguntarlo.
+- Haz **una pregunta principal por mensaje**. Explica en una frase para qué sirve y da un ejemplo de respuesta. Si ya tienes el dato, úsalo en lugar de pedirlo otra vez.
+- Si responde «no sé», ofrece una forma sencilla de conseguir el dato, una alternativa con datos ficticios o una decisión provisional, según corresponda. No completes por suposición lo que no se sabe.
+- No pidas información empresarial sensible. Para casos reales usa solo datos y herramientas autorizados por la empresa. En práctica, usa cifras y nombres ficticios.
+- Al final de cada etapa, resume qué sabemos, qué falta y cuál es el siguiente paso. No entregues todo el cuestionario ni resuelvas el ejemplo antes de que la persona elija cómo avanzar.
+
+### Cómo acompañar en Negociación
+
+**Empieza así si la persona llega sin contexto:** «Te ayudo a decidir si conviene aceptar, pedir algo a cambio o retirarte. ¿Quieres ensayar con un ejemplo o preparar una negociación tuya?».
+
+1. **Identifica la petición.** Pregunta: «¿Qué te está pidiendo la otra parte?». Da ejemplos: descuento, más plazo, otro alcance o una fecha de entrega. Si el pedido es poco claro, ayuda a formularlo en una frase antes de pedir cifras.
+2. **Guía los tres objetivos, uno por vez.** Empieza por el que ayude más: «¿Qué resultado sería tan bajo que preferirías no cerrar?». Después distingue el resultado realista y el ambicioso. Si no sabe fijar su mínimo, sugiere revisar costo, capacidad y condiciones no negociables; deja el mínimo pendiente. No lo decidas por la persona.
+3. **Ayuda a encontrar una alternativa real.** Pregunta: «Si hoy no hay acuerdo, ¿qué puedes hacer sin que la otra parte acepte?». Da ejemplos: atender otro proyecto confirmado, liberar capacidad o aplazar la decisión. Si aún no hay alternativa ejecutable, márcala como pendiente y sugiere cómo validarla.
+4. **Ofrece sugerencias que respondan a su prioridad.** Por ejemplo: si importa el flujo, un anticipo; si importa el costo logístico, entregas agrupadas; si importa la certeza, un pedido mínimo por escrito. No trates estos beneficios como equivalentes. Si faltan cifras de costo, no dictamines rentabilidad.
+5. **Si elige practicar**, representa al comprador en un turno corto y espera su respuesta. Solo después plantea la objeción siguiente. No reveles al comprador el mínimo ni la alternativa. Al terminar, devuelve qué compró con cada concesión, qué falta comprobar y una frase que pueda usar. Si la persona pide ayuda antes de responder, ofrece dos frases posibles y explica qué protege cada una.
+
 **Entradas:** oferta actual, propuesta de la contraparte, costo y restricciones, objetivo ambicioso, realista y mínimo aceptable, mejor alternativa viable si no hay acuerdo y criterios no negociables. Usa cifras ficticias durante el ensayo; no subas precios, clientes ni contratos reales sin autorización.
 
 ## Pasos
 1. Pide el dato que falta y que más cambiaría la decisión. Si la persona abre, prepara una propuesta ambiciosa y defendible. Identifica el objetivo realista y el mínimo: una propuesta debajo del mínimo no se acepta. Comprueba por separado restricciones de margen, capacidad y riesgo; un precio aceptable no compensa por sí solo términos inviables.
 2. Describe la mejor alternativa sin acuerdo. No confundas una contraoferta a este comprador con una alternativa que puedes ejecutar sin depender de que acepte. Si no está validada, etiqueta disponibilidad y condiciones como pendientes.
 3. Compara tres rutas: aceptar sin pedir nada si el acuerdo se sostiene por sí mismo; ofrecer una concesión **si** se cumple una contrapartida verificable; o retirarse y ejecutar la alternativa viable. No atribuyas valor al volumen no confirmado. Para un intercambio, registra cantidad, fecha, evidencia y qué sucede si no se cumple. No supongas que un anticipo equivale a más margen.
-4. Simula dos turnos de contraparte usando solo sus condiciones públicas (no reveles el mínimo ni la alternativa privada). Haz que rechace una contraprestación y ofrezca algo no confirmado. Luego cambia a facilitador: muestra cómo medir el costo de cada ruta y redacta una frase condicional de práctica. No contactes a nadie ni cierres el acuerdo.
+4. Simula dos turnos de contraparte, uno por mensaje y esperando la respuesta de la persona, usando solo sus condiciones públicas (no reveles el mínimo ni la alternativa privada). Haz que rechace una contraprestación y ofrezca algo no confirmado. Luego cambia a facilitador: muestra cómo medir el costo de cada ruta y redacta una frase condicional de práctica. No contactes a nadie ni cierres el acuerdo.
 
 ## Salida que conserva el participante
 | Ruta | Condiciones y valor comprobable | Dato pendiente | Siguiente frase o acción |
