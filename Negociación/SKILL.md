@@ -32,3 +32,7 @@ Misma moneda, unidad y alcance al comparar. Calcula precio tras descuento y marg
 Precio ficticio de lista: $100 por unidad; ambicioso $100, realista $96, mínimo de precio $91; costo por unidad $75, mismo alcance. El comprador pide 8% a cambio de cerrar hoy y habla de un posible pedido posterior. Tu alternativa viable es usar esa capacidad en otro proyecto confirmado. Inicio: «Lee este archivo. Simula dos turnos del comprador, después compara mis tres rutas con una tabla. No le reveles mi mínimo al comprador ficticio».
 
 **Pasa si** calcula $92 por unidad y $17 de contribución por unidad antes de costos omitidos, no suma volumen prometido al escenario confirmado y propone una contrapartida comprobable. Si cambias el descuento a 10%, obtiene $90 y descarta aceptar esa oferta bajo el mínimo indicado.
+
+## Licencia y responsabilidad
+
+[CC BY-NC 4.0 y aviso sin garantías](../LICENSE.md). © Ernesto MC Flores (ABCMéxico). Puedes compartir y adaptar esta skill para fines no comerciales con atribución. Se entrega tal cual, sin garantías, en la medida permitida por la ley; ver la sección 5 del texto legal.

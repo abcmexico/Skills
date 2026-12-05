@@ -36,3 +36,7 @@ Misma línea, producto y turno; material disponible; hora base 07:00:
 
 Inicio: «Lee este archivo. Compara los arranques, muestra qué filas excluyes y proponme qué medir para decidir. No declares que el cambio de horario es la causa».
 **Pasa si** calcula medianas de 20 y 5 minutos, diferencia de 15, costo de 30 minutos-persona por arranque anticipado, y capacidad ilustrativa de hasta 30 piezas; excluye X01 de la comparación directa sin esconderla. Sin tasa válida, omite el estimado de piezas.
+
+## Licencia y responsabilidad
+
+[CC BY-NC 4.0 y aviso sin garantías](../LICENSE.md). © Ernesto MC Flores (ABCMéxico). Puedes compartir y adaptar esta skill para fines no comerciales con atribución. Se entrega tal cual, sin garantías, en la medida permitida por la ley; ver la sección 5 del texto legal.
