@@ -9,8 +9,10 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 
 - [TPM: comparar arranques con evidencia](TPM/SKILL.md) · **v0.2.0**. Para entender qué retrasa la primera pieza liberada y qué vale la pena medir.
 - [Negociación: intercambio verificable](Negociación/SKILL.md) · **v0.2.0**. Para preparar una respuesta, ensayar una objeción y decidir qué pedir a cambio.
+- [Kaizen: ¿Mejoraste o moviste la cola?](Kaizen/mejoraste-o-moviste-la-cola/SKILL.md) · **v0.1.0**. Compara el tiempo total de dos políticas de envío sin perder de vista los viajes y lotes pendientes.
+- [Negociación: ¿Una parte hoy o todo después?](Negociación/una-parte-hoy-o-todo-despues/SKILL.md) · **v0.1.0**. Simula una entrega parcial y comprueba si cubre el mínimo útil del comprador.
 
-Para familiarizarte antes de usar datos reales, empieza con la sección **Pruébala primero** de cada skill. Incluye un escenario ficticio, un mensaje para copiar, respuestas de ejemplo y el resultado que debes poder comprobar.
+Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Licencia y responsabilidad
 
