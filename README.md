@@ -7,12 +7,18 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 2. Adjunta el archivo o pega su contenido en un chat nuevo. No necesitas instalar nada para probarla así.
 3. Escribe **«Guíame paso a paso. Es la primera vez que uso esta skill»**. La herramienta te hará una pregunta a la vez y puedes elegir un ejemplo ficticio o un caso propio. Si no sabes qué contestar, dilo: te sugerirá cómo avanzar.
 
-- [TPM: comparar arranques con evidencia](TPM/SKILL.md) · **v0.2.0**. Para entender qué retrasa la primera pieza liberada y qué vale la pena medir.
+- [TPM: comparar arranques con evidencia](TPM/comparar-arranques-con-evidencia/SKILL.md) · **v0.2.0**. Para entender qué retrasa la primera pieza liberada y qué vale la pena medir.
 - [Negociación: intercambio verificable](Negociación/intercambio-verificable/SKILL.md) · **v0.2.0**. Para preparar una respuesta, ensayar una objeción y decidir qué pedir a cambio.
 - [Kaizen: ¿Mejoraste o moviste la cola?](Kaizen/mejoraste-o-moviste-la-cola/SKILL.md) · **v0.1.0**. Compara el tiempo total de dos políticas de envío sin perder de vista los viajes y lotes pendientes.
 - [Negociación: ¿Una parte hoy o todo después?](Negociación/una-parte-hoy-o-todo-despues/SKILL.md) · **v0.1.0**. Simula una entrega parcial y comprueba si cubre el mínimo útil del comprador.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
+
+## Organización por tema
+
+Explora los índices de [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md) y [TPM](TPM/README.md).
+
+Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 
 ## Licencia y responsabilidad
 
