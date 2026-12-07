@@ -11,12 +11,16 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [Negociación: intercambio verificable](Negociación/intercambio-verificable/SKILL.md) · **v0.2.0**. Para preparar una respuesta, ensayar una objeción y decidir qué pedir a cambio.
 - [Kaizen: ¿Mejoraste o moviste la cola?](Kaizen/mejoraste-o-moviste-la-cola/SKILL.md) · **v0.1.0**. Compara el tiempo total de dos políticas de envío sin perder de vista los viajes y lotes pendientes.
 - [Negociación: ¿Una parte hoy o todo después?](Negociación/una-parte-hoy-o-todo-despues/SKILL.md) · **v0.1.0**. Simula una entrega parcial y comprueba si cubre el mínimo útil del comprador.
+- [5S: ¿Retiras el útil o lo proteges?](5S/retirar-o-proteger/SKILL.md) · **v0.1.0**. Decide dónde guardar un útil según el tiempo de recuperación por turno.
+- [OEE: ¿Peor OEE o menor salida?](OEE/peor-oee-o-menor-salida/SKILL.md) · **v0.1.0**. Distingue el peor OEE del punto que limita las piezas finales.
+- [Planeación: ¿Cambias la secuencia o proteges el plan?](Planeación%20de%20la%20Producción/cambias-la-secuencia/SKILL.md) · **v0.1.0**. Compara dos secuencias de producción según sus compromisos de entrega.
+- [TPM: De la ronda a la verificación](TPM/rondas-y-hallazgos/SKILL.md) · **v0.1.0**. Distingue las rondas completadas de la atención y verificación de hallazgos.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Organización por tema
 
-Explora los índices de [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md) y [TPM](TPM/README.md).
+Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md) y [TPM](TPM/README.md).
 
 Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 
