@@ -15,12 +15,16 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [OEE: ¿Peor OEE o menor salida?](OEE/peor-oee-o-menor-salida/SKILL.md) · **v0.1.0**. Distingue el peor OEE del punto que limita las piezas finales.
 - [Planeación: ¿Cambias la secuencia o proteges el plan?](Planeación%20de%20la%20Producción/cambias-la-secuencia/SKILL.md) · **v0.1.0**. Compara dos secuencias de producción según sus compromisos de entrega.
 - [TPM: De la ronda a la verificación](TPM/rondas-y-hallazgos/SKILL.md) · **v0.1.0**. Distingue las rondas completadas de la atención y verificación de hallazgos.
+- [5S: ¿Etiqueta o encaje?](5S/etiqueta-o-encaje/SKILL.md) · **v0.1.0**. Compara cómo se seleccionan y devuelven calibradores con dos diseños.
+- [Solución de problemas: ¿La máquina o el lote?](Soluci%C3%B3n%20de%20problemas/maquina-o-lote/SKILL.md) · **v0.1.0**. Contrasta máquinas y lotes para decidir qué hipótesis investigar.
+- [Planeación: ¿Terminas el lote o cambias ahora?](Planeaci%C3%B3n%20de%20la%20Producci%C3%B3n/secuencia-y-embarque/SKILL.md) · **v0.1.0**. Calcula el margen de un embarque sin perder de vista la cobertura del producto actual.
+- [TPM: ¿Paras hoy o esperas a mañana?](TPM/tpm-ventana-de-mantenimiento/SKILL.md) · **v0.1.0**. Compara ventanas con datos de cobertura y sin sustituir criterios de seguridad.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Organización por tema
 
-Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md) y [TPM](TPM/README.md).
+Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md) y [TPM](TPM/README.md).
 
 Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 
