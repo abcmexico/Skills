@@ -19,12 +19,14 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [Solución de problemas: ¿La máquina o el lote?](Soluci%C3%B3n%20de%20problemas/maquina-o-lote/SKILL.md) · **v0.1.0**. Contrasta máquinas y lotes para decidir qué hipótesis investigar.
 - [Planeación: ¿Terminas el lote o cambias ahora?](Planeaci%C3%B3n%20de%20la%20Producci%C3%B3n/secuencia-y-embarque/SKILL.md) · **v0.1.0**. Calcula el margen de un embarque sin perder de vista la cobertura del producto actual.
 - [TPM: ¿Paras hoy o esperas a mañana?](TPM/tpm-ventana-de-mantenimiento/SKILL.md) · **v0.1.0**. Compara ventanas con datos de cobertura y sin sustituir criterios de seguridad.
+- [IA aplicada: ¿Escalas un piloto que ahorra trabajo, pero no tiempo al cliente?](IA%20Aplicada/piloto-de-ia-sin-mejora-al-cliente/SKILL.md) · **v0.1.0**. Compara la mejora local con la resolución del cliente antes de ampliar un piloto.
+- [Calidad: ¿Ajustas el detector o corriges cómo se presenta la pieza?](Calidad/detectar-incompletas-sin-rechazar-buenas/SKILL.md) · **v0.1.0**. Distingue piezas incompletas que pasan y piezas completas que el equipo rechaza.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Organización por tema
 
-Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md) y [TPM](TPM/README.md).
+Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md), [IA Aplicada](IA%20Aplicada/README.md), [Calidad](Calidad/README.md) y [TPM](TPM/README.md).
 
 Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 
