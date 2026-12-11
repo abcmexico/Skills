@@ -21,12 +21,18 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [TPM: ¿Paras hoy o esperas a mañana?](TPM/tpm-ventana-de-mantenimiento/SKILL.md) · **v0.1.0**. Compara ventanas con datos de cobertura y sin sustituir criterios de seguridad.
 - [IA aplicada: ¿Escalas un piloto que ahorra trabajo, pero no tiempo al cliente?](IA%20Aplicada/piloto-de-ia-sin-mejora-al-cliente/SKILL.md) · **v0.1.0**. Compara la mejora local con la resolución del cliente antes de ampliar un piloto.
 - [Calidad: ¿Ajustas el detector o corriges cómo se presenta la pieza?](Calidad/detectar-incompletas-sin-rechazar-buenas/SKILL.md) · **v0.1.0**. Distingue piezas incompletas que pasan y piezas completas que el equipo rechaza.
+- [OEE: ¿Paros cortos o paro largo?](OEE/oee-paros-cortos-o-paro-largo/SKILL.md) · **v0.1.0**. Compara la pérdida observada y la posibilidad de que el paro vuelva a ocurrir.
+- [Negociación: ¿Precio fijo o indexado?](Negociaci%C3%B3n/negociacion-precio-fijo-o-variable/SKILL.md) · **v0.1.0**. Calcula el punto de equilibrio y verifica quién asume las variaciones.
+- [Kaizen: ¿Quién debería hacer el recorrido?](Kaizen/material-o-ruta/SKILL.md) · **v0.1.0**. Compara acercar el material con reponerlo mediante una ruta de Water Spider.
+- [TPM: ¿Quién hace la revisión diaria?](TPM/quien-revisa/SKILL.md) · **v0.1.0**. Distingue la revisión visual del operador del diagnóstico de Mantenimiento.
+- [Data Analytics: Misma mediana. Distinto riesgo.](An%C3%A1lisis%20de%20Datos/misma-mediana/SKILL.md) · **v0.1.0**. Mide cuántos lotes rebasan el plazo y deja el análisis listo para repetir.
+- [Jornada de 40 horas: ¿Recuperas tiempo o redistribuyes pedidos?](Planeaci%C3%B3n%20de%20la%20Producci%C3%B3n/dos-horas-de-capacidad/SKILL.md) · **v0.1.0**. Compara recuperar tiempo con SMED o repartir la carga sin desplazar compromisos.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Organización por tema
 
-Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md), [IA Aplicada](IA%20Aplicada/README.md), [Calidad](Calidad/README.md) y [TPM](TPM/README.md).
+Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md), [IA Aplicada](IA%20Aplicada/README.md), [Calidad](Calidad/README.md), [TPM](TPM/README.md) y [Análisis de Datos](An%C3%A1lisis%20de%20Datos/README.md).
 
 Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 

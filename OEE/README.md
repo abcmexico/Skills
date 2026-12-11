@@ -1,5 +1,6 @@
 # Skills de OEE
 
 - [OEE: ¿Peor OEE o menor salida?](peor-oee-o-menor-salida/SKILL.md) · **v0.1.0**. Distingue el peor OEE del punto que limita las piezas finales.
+- [OEE: ¿Paros cortos o paro largo?](oee-paros-cortos-o-paro-largo/SKILL.md) · **v0.1.0**. Compara la pérdida observada y la posibilidad de que el paro vuelva a ocurrir.
 
 Abre `SKILL.md` y empieza por el caso ficticio. [Licencia y aviso sin garantías](../LICENSE.md).

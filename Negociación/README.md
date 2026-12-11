@@ -4,5 +4,6 @@ Elige un ejercicio y abre su `SKILL.md`. Puedes adjuntarlo en ChatGPT o copiarlo
 
 - [¿Concedes o intercambias? · Intercambio verificable](intercambio-verificable/SKILL.md) · **v0.2.0**. Prepara tus objetivos y practica qué pedir a cambio de una concesión.
 - [¿Una parte hoy o todo después?](una-parte-hoy-o-todo-despues/SKILL.md) · **v0.1.0**. Simula una entrega parcial y descubre el mínimo útil del comprador.
+- [Negociación: ¿Precio fijo o indexado?](negociacion-precio-fijo-o-variable/SKILL.md) · **v0.1.0**. Calcula el punto de equilibrio y verifica quién asume las variaciones.
 
 [Licencia y aviso sin garantías](../LICENSE.md).
