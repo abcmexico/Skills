@@ -27,12 +27,16 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [TPM: ¿Quién hace la revisión diaria?](TPM/quien-revisa/SKILL.md) · **v0.1.0**. Distingue la revisión visual del operador del diagnóstico de Mantenimiento.
 - [Data Analytics: Misma mediana. Distinto riesgo.](An%C3%A1lisis%20de%20Datos/misma-mediana/SKILL.md) · **v0.1.0**. Mide cuántos lotes rebasan el plazo y deja el análisis listo para repetir.
 - [Jornada de 40 horas: ¿Recuperas tiempo o redistribuyes pedidos?](Planeaci%C3%B3n%20de%20la%20Producci%C3%B3n/dos-horas-de-capacidad/SKILL.md) · **v0.1.0**. Compara recuperar tiempo con SMED o repartir la carga sin desplazar compromisos.
+- [Lean Manager: ¿Quién lidera la prueba en planta?](Lean%20Manager/prueba-de-equipo-en-planta/SKILL.md) · **v0.1.0**. Compara la prueba del proveedor con un turno real antes de recomendar aceptación.
+- [Solución de problemas: Alcance de contención](Soluci%C3%B3n%20de%20problemas/ventana-de-contencion/SKILL.md) · **v0.1.0**. Delimita qué lotes investigar sin autorizar su liberación.
+- [TPM: ¿La primera pieza más temprano mejora la salida?](TPM/primera-pieza-o-salida/SKILL.md) · **v0.1.0**. Comprueba si adelantar el arranque evita que el cuello de botella se quede sin material.
+- [IA aplicada: ¿Cobrar antes o recuperar saldos?](IA%20Aplicada/cobrar-antes-o-recuperar/SKILL.md) · **v0.1.0**. Separa los pagos adelantados de la recuperación que puede atribuirse a un piloto.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
 ## Organización por tema
 
-Explora los índices de [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md), [IA Aplicada](IA%20Aplicada/README.md), [Calidad](Calidad/README.md), [TPM](TPM/README.md) y [Análisis de Datos](An%C3%A1lisis%20de%20Datos/README.md).
+Explora los índices de [Lean Manager](Lean%20Manager/README.md), [5S](5S/README.md), [Kaizen](Kaizen/README.md), [Negociación](Negociación/README.md), [OEE](OEE/README.md), [Planeación de la Producción](Planeación%20de%20la%20Producción/README.md), [Solución de problemas](Soluci%C3%B3n%20de%20problemas/README.md), [IA Aplicada](IA%20Aplicada/README.md), [Calidad](Calidad/README.md), [TPM](TPM/README.md) y [Análisis de Datos](An%C3%A1lisis%20de%20Datos/README.md).
 
 Cada skill tiene su propia subcarpeta dentro de su tema: `Tema/nombre-de-la-skill/SKILL.md`. El `README.md` de cada tema lista sus skills. Los avisos que conservan enlaces antiguos no son skills adicionales.
 
