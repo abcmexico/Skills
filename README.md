@@ -31,6 +31,10 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [Solución de problemas: Alcance de contención](Soluci%C3%B3n%20de%20problemas/ventana-de-contencion/SKILL.md) · **v0.1.0**. Delimita qué lotes investigar sin autorizar su liberación.
 - [TPM: ¿La primera pieza más temprano mejora la salida?](TPM/primera-pieza-o-salida/SKILL.md) · **v0.1.0**. Comprueba si adelantar el arranque evita que el cuello de botella se quede sin material.
 - [IA aplicada: ¿Cobrar antes o recuperar saldos?](IA%20Aplicada/cobrar-antes-o-recuperar/SKILL.md) · **v0.1.0**. Separa los pagos adelantados de la recuperación que puede atribuirse a un piloto.
+- [Kanban: ¿Cambias el surtido o la ruta?](Lean%20Manager/kanban-localizar-la-espera/SKILL.md) · **v0.1.0**. Separa alistamiento y traslado por turno antes de elegir qué cambiar.
+- [Negociación: ¿Volumen mínimo o flexibilidad?](Negociaci%C3%B3n/negociar-minimo-o-flexibilidad/SKILL.md) · **v0.1.0**. Compara el desembolso de dos ofertas y calcula su punto de equilibrio.
+- [Calidad: ¿Quién mide y quién audita?](Calidad/autoinspeccion-y-auditoria-de-primera-pieza/SKILL.md) · **v0.1.0**. Distingue la autoinspección, la auditoría y la autoridad de liberación.
+- [5S: Etiqueta roja, decidir y ejecutar](5S/etiquetas-5s-decision-ejecucion-verificacion/SKILL.md) · **v0.1.0**. Distingue decidir, ejecutar y verificar en el seguimiento de etiquetas.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 
