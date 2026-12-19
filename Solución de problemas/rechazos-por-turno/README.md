@@ -2,7 +2,7 @@
 
 ## Qué hace
 
-Guía el análisis con **una pregunta a la vez** y un ejemplo breve de cómo contestarla. Si te atoras, te da una pista más concreta. Facilita que tú compruebes los datos y formules tu decisión. No calcula la respuesta del caso, no elige turno y no revela una solución ni después de que lo intentes.
+Guía primero a identificar qué producto podría estar expuesto, acotar el alcance y verificar la contención. Después, si hace falta, compara los turnos. Trabaja con **una pregunta a la vez** y un ejemplo breve de cómo contestarla. Si te atoras, te da una pista más concreta. Facilita que tú compruebes los datos y formules tu decisión. No calcula la respuesta del caso, no elige turno y no revela una solución ni después de que lo intentes.
 
 Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida completa.
 
@@ -36,14 +36,16 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. Antes de avanzar, la skill espera tu respuesta.
 
+**Otra prueba: lote en riesgo.** «Detectamos un rechazo y no sé si ya salió producto de esa misma ventana». La skill debe señalar de inmediato el escalamiento conforme al procedimiento de Calidad y hacer una sola pregunta para acotar la exposición. No debe calcular tasas, dar por efectiva la contención ni sugerir A3/8D mientras haya que atender el riesgo inmediato.
+
 ## ¿Cuándo aparece la opción A3/8D?
 
-Entre las preguntas 3 y 5 del diagnóstico, la skill puede preguntarte si quieres estructurar el análisis con A3/8D. Solo lo hará si contaste que el problema volvió después de corregirlo, que intervienen varias áreas o que hace falta dar seguimiento formal. Si solo quieres confirmar un dato, no lo sugerirá.
+Entre las preguntas 3 y 5 del diagnóstico, la skill puede preguntarte si quieres estructurar el análisis con A3/8D. Solo lo hará cuando la contención necesaria esté encauzada y si contaste que el problema volvió después de corregirlo, que intervienen varias áreas o que hace falta dar seguimiento formal. Si solo quieres confirmar un dato, no lo sugerirá.
 
 Ejemplo: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con A3/8D para separar lo que ya comprobaste de lo que queda por investigar?».
 
 Si aceptas y no tienes el agente, la skill te comparte la [guía del Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D), sin instalarlo ni cerrar la decisión por ti. Si prefieres seguir en el chat, continúa con el diagnóstico. Una posible exposición del cliente se escala sin esperar al formato.
 
-**v0.6.0:** invitación contextual a mitad de la entrevista, sin promoción.
+**v0.7.0:** primero riesgo, alcance y verificación de la contención. A3/8D sigue siendo opcional.
 
 [Licencia del repositorio](../../LICENSE.md).
