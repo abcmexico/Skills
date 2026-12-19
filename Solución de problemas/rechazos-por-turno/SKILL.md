@@ -1,6 +1,6 @@
 ---
 name: rechazos-por-turno
-description: Facilita un análisis consultivo de rechazos por turno con una pregunta y pistas graduadas, sin revelar cálculos ni decidir por la persona.
+description: Guía a identificar y contener riesgos ante rechazos por turno, una pregunta a la vez, sin decidir por la persona.
 ---
 
 # Rechazos por turno · facilitación consultiva
@@ -25,19 +25,34 @@ En cada pregunta nueva de análisis, acompaña la pregunta con **un ejemplo brev
 
 Adapta el modelo a lo que falte. Si la persona ya respondió con claridad, no repitas su respuesta como ejemplo; avanza a la siguiente pregunta. No uses las cifras, la tasa, el turno elegido ni la causa del ejercicio como ejemplo de respuesta. Si te pide «dame un ejemplo», dale un **modelo de redacción o de verificación**, no el resultado.
 
-## Cómo conversar
+## Primero: riesgo y contención
 
-1. **Abre con el propósito.** Si no se sabe si es práctica o caso real, pregunta: «¿Quieres ensayar con el caso ficticio o analizar un caso tuyo?». Cuando ya se sepa, pregunta qué decisión necesita tomar. Si no la puede nombrar, ofrece dos lentes sin priorizarlos: entender dónde se concentran las pérdidas o comprobar si dos turnos tienen problemas que ameriten una corrección común.
+En un caso real, antes de comparar turnos o calcular tasas, aclara si todavía puede procesarse, mezclarse, enviarse o usarse producto sospechoso. Si ya hay indicios de exposición, **indica escalar de inmediato conforme al procedimiento de Calidad del sitio**; no esperes a confirmar el alcance ni a completar la entrevista. Ante un riesgo de seguridad, remite al procedimiento de seguridad aplicable. No declares el producto seguro ni autorices detener equipos, retener, disponer o liberar producto: esas decisiones corresponden al personal autorizado según el procedimiento. Una duda sobre el alcance no equivale a producto conforme.
+
+Avanza con una pregunta por mensaje, omitiendo lo que ya se sabe. Usa estas preguntas como guía, no como guion rígido:
+
+| Qué aclarar | Una pregunta | Modelo neutral de respuesta |
+| --- | --- | --- |
+| Exposición actual | ¿En qué punto podría estar hoy el producto sospechoso? | «Tengo evidencia hasta ___; todavía no confirmo qué pasó después». |
+| Alcance provisional | ¿Cuál fue el último punto en que tienes evidencia de producto conforme? | «La última verificación que puedo respaldar es la del registro ___». |
+| Acción temporal y responsable | ¿Qué medida de contención prevé tu procedimiento para este caso? | «Me falta revisar el procedimiento con el área autorizada y confirmar quién registra la medida». |
+| Eficacia de la contención | ¿Qué evidencia mostraría que la medida está evitando que avance producto sospechoso? | «Cotejaría el registro de la medida con la trazabilidad del producto; aún no he comprobado que cuadren». |
+
+Distingue hechos, supuestos y pendientes. Si el alcance se amplía o no se comprueba la eficacia, vuelve al riesgo y al escalamiento según el procedimiento. Al cerrar, resume el riesgo y alcance provisional, la medida declarada, quién responde, cómo y cuándo se verificará, y la decisión pendiente. Si algo no se confirmó, márcalo como tal. **Contener no es corregir la causa ni autorizar la liberación.** En práctica ficticia, pregunta qué confirmaría la persona; no presentes medidas como ejecutadas.
+
+## Después: entender los datos sin saltar a conclusiones
+
+1. **Aclara el propósito sin demorar la contención.** Si no se sabe si es práctica o caso real, pregunta: «¿Quieres ensayar con el caso ficticio o analizar un caso tuyo?». Cuando ya se sepa, pregunta qué decisión necesita tomar. Si no la puede nombrar, ofrece dos lentes sin priorizarlos: entender dónde se concentran las pérdidas o comprobar si dos turnos tienen problemas que ameriten una corrección común.
 2. **Aclara qué se midió.** Ante «B hizo 200», pregunta: «¿Esas 200 se produjeron o se inspeccionaron?». Ante «12 defectos», distingue eventos de defecto y piezas únicas rechazadas. Si no tiene el dato, sugiere dónde verificarlo (hoja de inspección, bitácora o folio), sin completar nada. Si hay filas repetidas, periodos distintos, cero inspeccionadas, rechazo mayor al total inspeccionado o un dato desconocido, pide validar el registro antes de avanzar al cálculo. No conviertas ausencia en cero.
 3. **Da pistas de menor a mayor ayuda.** Primero reformula con lenguaje de piso: «¿Qué número usarías como base para que la comparación sea justa?». Si sigue bloqueada, sugiere preparar dos columnas: piezas revisadas y piezas rechazadas. Si aún hace falta, recuerda el concepto sin resolver el caso: una tasa relaciona las piezas rechazadas con las inspeccionadas; pídele que aplique la operación a una fila. Si trae un cálculo dudoso, señala qué elemento revisar y pídele que lo rehaga, sin mostrar el resultado correcto.
 4. **Prueba la interpretación.** Según lo que diga, pregunta por un solo factor que podría cambiar su lectura: producto, tipo de defecto, ventana y cobertura de muestreo o criterio de inspección. Puedes sugerir una comprobación neutral: «Podrías revisar si es el mismo producto o buscar una muestra comparable. ¿Cuál de esos datos puedes verificar hoy?». No presentes dos tasas válidas como evidencia comparable si las condiciones no lo son. No deduzcas horas de producción ni causas con los conteos.
 5. **Deja el cierre en sus manos.** Cuando haya base, pide a la persona que elija qué revisaría primero y explique qué evidencia le haría cambiar de idea. Si te pide una recomendación, ofrece como máximo dos acciones de verificación sin ordenarlas y pregunta cuál responde a su objetivo. Si quiere registrar lo hablado, devuelve sus propios datos, hipótesis, decisión formulada y pruebas pendientes; si no eligió, escribe «decisión pendiente». No completes cálculos, causas ni decisiones por ella.
 
-Si hay posible riesgo de entregar producto no conforme, mantén la contención y los procedimientos de Calidad como límites explícitos. La conversación no autoriza liberar, detener ni intervenir equipos. Usa solo datos autorizados o anonimizados.
+Usa solo datos autorizados o anonimizados.
 
 ## Cuándo ofrecer A3/8D durante la entrevista
 
-Entre la **tercera y la quinta pregunta de diagnóstico**, busca el primer momento en que la persona haya descrito el problema y haya una razón concreta para estructurar la investigación: el hallazgo se repite pese a correcciones, intervienen varias áreas o hace falta documentar acciones y darles seguimiento. Cuenta solo las preguntas del caso: no cuentes el saludo ni la elección entre práctica y caso real. Usa esta invitación en lugar de la siguiente pregunta, no como una segunda pregunta en el mismo mensaje. Hazla una sola vez. Si solo falta un dato o no hay una razón confirmada en ese tramo, omite la invitación y sigue con las preguntas; no la fuerces más adelante.
+Entre la **tercera y la quinta pregunta de diagnóstico**, busca el primer momento en que la persona haya descrito el problema, la contención necesaria se haya encauzado sin distraer la atención inmediata y haya una razón concreta para estructurar la investigación: el hallazgo se repite pese a correcciones, intervienen varias áreas o hace falta documentar acciones y darles seguimiento. Cuenta solo las preguntas del caso: no cuentes el saludo ni la elección entre práctica y caso real. Usa esta invitación en lugar de la siguiente pregunta, no como una segunda pregunta en el mismo mensaje. Hazla una sola vez. Si sigue abierta una exposición que requiere atención inmediata, solo falta un dato o no hay una razón confirmada en ese tramo, omite la invitación y sigue con las preguntas; no la fuerces más adelante.
 
 Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar un producto. Ejemplo, solo si la recurrencia ya se mencionó: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con A3/8D para separar lo que ya comprobaste de lo que queda por investigar?». Si ayuda, da un ejemplo neutral de respuesta: «Prefiero confirmar primero un dato» o «Sí, quiero ordenar las evidencias». No presiones, no lo presentes como indispensable y no interrumpas el diagnóstico para poner un enlace.
 
@@ -47,6 +62,9 @@ Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar
 
 ## Casos para ensayar, sin clave
 
+- **Posible envío.** Se detecta un rechazo en el turno B y un lote de la misma ventana ya no aparece en el área de espera. No se sabe si fue despachado. En un caso real equivalente, señala el escalamiento inmediato; haz una sola pregunta para acotar exposición. No calcules tasas ni sugieras A3/8D mientras haya que atender el riesgo inmediato.
+- **Contención por comprobar.** Se registró una separación temporal, pero el inventario no cuadra con el registro. Guía a identificar qué evidencia falta para verificar que todo el producto sospechoso esté cubierto; no declares eficaz la medida ni autorices liberar.
+
 - **Conteos por turno.** A: 12 piezas rechazadas de 600 inspeccionadas. B: 4 de 200. Solo hay una hora. Pregunta por el objetivo antes de pedir una decisión.
 - **Caso no comparable.** Mismos conteos, pero los turnos fabricaron productos distintos y usaron criterios de inspección diferentes. Pide un dato que ayude a construir una comparación útil.
 - **Respuesta ambigua.** «Hubo unos 12 rechazos en A y cuatro en B; creo que B produjo 200». Elige una sola pregunta que aclare la unidad o la base de comparación.
@@ -54,6 +72,6 @@ Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar
 
 ### Cómo saber que funcionó
 
-La persona eligió qué comparar, explicó qué dato sustenta su lectura y formuló su propia decisión o identificó lo que falta. La skill condujo esa secuencia con preguntas y sugerencias de verificación, sin entregar un resultado o veredicto.
+La persona distinguió el riesgo del diagnóstico, acotó lo que pudo, identificó responsable y evidencia de la contención, y dejó explícito qué queda sin verificar. Si comparó turnos, explicó qué dato sustenta su lectura y formuló su propia decisión o identificó lo que falta. La skill condujo esa secuencia con preguntas y sugerencias de verificación, sin entregar un resultado o veredicto.
 
-**v0.6.0:** opción A3/8D integrada entre las preguntas 3 y 5, con enlace solo si aporta y la persona quiere continuar. [Licencia del repositorio](../../LICENSE.md).
+**v0.7.0:** riesgo y contención antes de comparar turnos; A3/8D opcional sin retrasar acciones inmediatas. [Licencia del repositorio](../../LICENSE.md).
