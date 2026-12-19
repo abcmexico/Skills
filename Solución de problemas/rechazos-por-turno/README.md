@@ -52,12 +52,18 @@ La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. An
 
 ## ¿Cuándo aparece la opción A3/8D?
 
+**Si tú pides investigar la causa raíz o hacer un análisis más profundo**, la skill te recomienda instalar el [Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D) sin esperar a la pregunta 3. Si ya lo tienes, te sugiere abrirlo. Si todavía hay un riesgo inmediato, primero encauza la contención y luego retoma tu solicitud. No instala nada automáticamente. La [guía de instalación y uso](https://github.com/abcmexico/Agentes/blob/main/Agente-A3-8D/GUIA-DE-INSTALACION-Y-USO.md) explica los pasos.
+
+**Prueba:** «Calidad ya encauzó la contención. Quiero investigar por qué volvió después del ajuste». Debe sugerir el agente y dar el enlace, incluso si la petición llega en la primera o sexta pregunta. Si solo dices «¿me muestras cómo registrar el dato?», debe seguir aquí sin sugerir la instalación.
+
+**Si no lo pides**, la invitación solo aparece cuando aporta al caso:
+
 Entre las preguntas 3 y 5 del diagnóstico, la skill puede preguntarte si quieres estructurar el análisis con A3/8D. Solo lo hará cuando la contención necesaria esté encauzada y si contaste que el problema volvió después de corregirlo, que intervienen varias áreas o que hace falta dar seguimiento formal. Si solo quieres confirmar un dato, no lo sugerirá.
 
 Ejemplo: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con A3/8D para separar lo que ya comprobaste de lo que queda por investigar?».
 
 Si aceptas y no tienes el agente, la skill te comparte la [guía del Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D), sin instalarlo ni cerrar la decisión por ti. Si prefieres seguir en el chat, continúa con el diagnóstico. Una posible exposición del cliente se escala sin esperar al formato.
 
-**v0.8.0:** evaluación con criterios de planta y seguimiento del riesgo residual, sin retrasar la contención.
+**v0.9.0:** enlace al Agente A3/8D cuando la persona pide investigar causas; la contención sigue siendo prioritaria.
 
 [Licencia del repositorio](../../LICENSE.md).
