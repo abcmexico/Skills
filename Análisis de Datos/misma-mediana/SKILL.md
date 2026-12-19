@@ -3,6 +3,15 @@ name: misma-mediana
 description: Compara el tiempo típico y los lotes que rebasan un plazo con dos muestras comparables, sin confundir mediana con riesgo de demora.
 ---
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Medianas iguales con distinta frecuencia de lotes fuera de plazo.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 Recibe tiempo por lote y máquina, producto, turno, ID y fecha, límite y unidad. Si falta el tiempo no lo lleves a cero; muestra excluidos, IDs y si la cobertura permite comparar. Asegúrate de que cada fila es un lote comparable, y no cuentes dos veces un ID repetido.
 
 Calcula por máquina la mediana y la fracción que tarda estrictamente más que el límite. Entrega tabla Máquina | Lotes válidos | Mediana | Fuera de plazo | IDs | Limitación. Distingue observaciones de predicciones. No declares significancia, causalidad ni capacidad garantizada. Si se solicita un contraste inferencial, trata ese encargo por separado y explica qué hipótesis puede probar el diseño.

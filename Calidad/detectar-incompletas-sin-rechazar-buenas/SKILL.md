@@ -5,6 +5,15 @@ description: Compara dos ajustes de un detector binario por pieza de referencia 
 
 # Detectar incompletas sin rechazar buenas
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Falso pase de una pieza incompleta; el ensayo no autoriza liberar.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 Adjunta este archivo en un chat nuevo y escribe «Guíame con el caso ficticio, una pregunta a la vez». El ejercicio evalúa decisiones por atributos (pasa/no pasa), no un estudio de medición continua. No reemplaza el procedimiento de liberación.
 
 1. Pide la condición de referencia de cada pieza, identificador anónimo, ajuste, réplica, turno y resultado. Definir antes de probar qué se considera incompleta, protocolo de repetición, criterio de aceptación por tipo de error y responsable de Calidad. No uses datos no autorizados ni pruebas que interfieran con controles de seguridad.

@@ -6,6 +6,15 @@ version: 0.1.0
 
 # Skill OEE · ¿Peor OEE o menor salida?
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Mayor OEE local sin más salida conforme del sistema.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 ## Empieza aquí
 Abre un chat nuevo, adjunta este archivo y escribe: «Guíame con el caso ficticio de esta skill. Hazme una pregunta a la vez y no me muestres la solución hasta que responda». Para un caso real, pide primero permiso de la empresa y utiliza datos autorizados, sin identificadores ni texto confidencial. No necesita conectores.
 

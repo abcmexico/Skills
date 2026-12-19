@@ -5,6 +5,15 @@ description: Prioriza una sola intervención comparando pérdida observada y rec
 
 # OEE: ¿paros cortos o paro largo?
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Evento poco frecuente con consecuencias graves oculto por el promedio.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 ## Entradas
 Línea y ventana de análisis, bitácora con turno, folio, inicio y fin, causas confirmadas, próxima ventana de entrega, piezas buenas y minutos planificados si también se quiere calcular OEE.
 

@@ -4,6 +4,15 @@ description: Asigna el seguimiento de una obstrucción repetida sin confundir la
 ---
 # Dueño del seguimiento 5S
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Obstrucción activa sin protección mientras se discute quién da seguimiento.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 **Entradas.** Zona exacta, fecha/turno, evidencia o folio, estado de contención, autoridad sobre el acomodo, turnos y áreas afectadas, persona o rol que pueda coordinar, fecha de comprobación. Anonimiza los reportes antes de usar IA.
 
 1. Si hay exposición, sigue el procedimiento de seguridad del sitio. No uses esta skill para autorizar operar o reabrir un paso. Anota quién contuvo y qué se verificó.

@@ -4,6 +4,15 @@ description: >-
   Guía una investigación inicial de defectos que separa efectos de máquina y lote con comparaciones trazables, contención y un próximo paso verificable.
 ---
 # Solución de problemas: ¿La máquina o el lote?
+
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Salida de producto sospechoso antes de distinguir máquina y lote.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
 ## Empieza aquí
 Adjunta este archivo en un chat nuevo y escribe «Guíame con el caso ficticio, una pregunta a la vez». Ofrece «Caso ficticio» o «Mi caso». Entrega la evidencia en dos rondas y no muestres la clave antes de responder.
 ## Entradas

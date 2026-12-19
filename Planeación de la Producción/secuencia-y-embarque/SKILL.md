@@ -5,6 +5,15 @@ description: Compara terminar un lote o cambiar de producto para proteger un emb
 
 # Secuencia y embarque
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Embarque prometido sin considerar el cambio, la inspección o la liberación.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 Usa esta skill cuando dos órdenes compitan por una línea y se necesite decidir cuál atender primero. No reprograma ni promete entregas.
 
 1. Pregunta en un solo bloque: hora actual y cierre del embarque; piezas buenas pendientes; minutos restantes del lote actual; tiempo de cambio, fabricación y liberación/traslado de la orden urgente; cobertura del producto actual; si se permite pausar sin pérdida. Acepta fecha y hora si se cruza de día. Si faltan datos, no los conviertas en cero; calcula solo lo que esté respaldado o da un rango explícito.

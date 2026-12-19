@@ -5,6 +5,15 @@ description: Convierte etiquetas rojas 5S en decisiones y movimientos verificabl
 
 # Seguimiento de etiquetas 5S
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Traslado de útiles críticos sin quien valide uso o destino.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 ## Entradas
 ID, zona, objeto, uso y turno según evidencia, plazo de decisión, rol decisor, destino autorizado y fecha de aprobación, plazo y rol de ejecución, fecha de ejecución, evidencia y fecha de verificación, corte local. Sin datos personales.
 

@@ -5,6 +5,15 @@ description: Decide si una revisión visual básica corresponde al operador o a 
 
 # TPM · ¿Quién revisa?
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Diagnóstico o intervención del operador fuera de su autorización.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 Pega este archivo en un chat. Usa datos ficticios o aprobados. No cambies el procedimiento, los controles de arranque, los límites de intervención ni las autorizaciones de la planta.
 
 1. Pide qué señal se observa, desde dónde, qué instrucciones o fotos vigentes la distinguen, a qué hora puede revisar cada rol y cómo se reporta una excepción. Si falta un dato, identifícalo; no lo inventes.

@@ -4,6 +4,15 @@ description: Compara una prueba de empaque alterno y una entrega parcial del ori
 ---
 # Negociar prueba o entrega parcial
 
+## Riesgo y contención antes de decidir
+
+**Riesgo a comprobar:** Muestra de empaque alterno tratada como aprobación de especificación.
+
+Al empezar el caso, pregunta qué objetivo o persona podría quedar afectada y cómo se detectaría. Si en un caso real hay exposición inmediata, indica escalar según el procedimiento o al responsable autorizado antes de recomendar. En una simulación, plantea el riesgo sin resolver el dilema.
+
+Distingue consecuencia y posibilidad con la evidencia disponible. Contrástalas con el criterio de planta o del acuerdo, sin inventar umbrales, probabilidades ni aprobaciones. Si el riesgo sigue abierto, registra qué control se propone, cómo comprobar su eficacia, qué riesgo queda, quién lo revisará y cuándo. Mantén una pregunta por turno cuando la dinámica sea consultiva. Adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización.
+
+
 **Entradas.** Existencias aprobadas, consumo y horizonte en días hábiles, pedidos críticos, SKU de ambos empaques, fechas que el proveedor puede comprometer, criterios de Ingeniería/Calidad y responsable de liberación. Usa fichas autorizadas; no compartas cotizaciones con datos sensibles.
 
 1. Calcula cobertura = existencias aprobadas ÷ consumo diario, con el mismo calendario. Si el consumo es irregular, revisa pedidos día-a-día o usa un rango explícito.
