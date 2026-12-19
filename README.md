@@ -39,6 +39,10 @@ Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 - [Solución de problemas: Rechazos por turno](Soluci%C3%B3n%20de%20problemas/rechazos-por-turno/SKILL.md) · **v0.1.0**. Distingue cantidad rechazada, tasa y evidencia para investigar.
 - [Kaizen: Priorizar un cambio de diseño](Kaizen/priorizar-cambio-diseno/SKILL.md) · **v0.1.0**. Decide qué prototipar primero y documenta qué evidencia cambiaría la prioridad.
 - [5S: Evaluar 5S cuando falta una herramienta](5S/evaluar-5s-herramienta-faltante/SKILL.md) · **v0.1.0**. Compara evaluadores de una misma práctica sin confundir asistencia con competencia.
+- [Lean Manager: Elegir qué verificar antes de una auditoría](Lean%20Manager/elegir-verificacion-preauditoria/SKILL.md) · **v0.1.0**. Compara recuperar registros con observar el relevo de turno.
+- [TPM: Priorizar una hora de paro ante fallas repetidas](TPM/priorizar-hora-paro-falla-repetida/SKILL.md) · **v0.1.0**. Compara cambio preventivo e inspección cuando compiten por la misma ventana.
+- [5S: Dueño del seguimiento 5S](5S/dueno-del-seguimiento-5s/SKILL.md) · **v0.1.0**. Define quién sigue una obstrucción repetida y qué evidencia permite cerrarla.
+- [Negociación: Negociar prueba o entrega parcial](Negociaci%C3%B3n/negociar-prueba-o-entrega-parcial/SKILL.md) · **v0.1.0**. Compara cobertura y plazos sin confundir disponibilidad con aprobación técnica.
 
 Para familiarizarte antes de usar datos reales, empieza con el ejemplo ficticio y sigue las instrucciones de arranque de la skill que elijas. Usa los resultados esperados para comprobar tu práctica.
 

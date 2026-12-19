@@ -6,6 +6,7 @@
 - [TPM: ¿Quién hace la revisión diaria?](quien-revisa/SKILL.md) · **v0.1.0**. Distingue la revisión visual del operador del diagnóstico de Mantenimiento.
 - [TPM: ¿La primera pieza más temprano mejora la salida?](primera-pieza-o-salida/SKILL.md) · **v0.1.0**. Comprueba si adelantar el arranque evita que el cuello de botella se quede sin material.
 - [TPM: Cierre de fallas recurrentes](tpm-cierre-fallas-recurrentes/SKILL.md) · **v0.1.0**. Separa una reparación terminada de una falla cuya solución se verificó.
+- [TPM: Priorizar una hora de paro ante fallas repetidas](priorizar-hora-paro-falla-repetida/SKILL.md) · **v0.1.0**. Compara cambio preventivo e inspección cuando compiten por la misma ventana.
 
 Abre el `SKILL.md` de la carpeta correspondiente y empieza por el caso ficticio.
 

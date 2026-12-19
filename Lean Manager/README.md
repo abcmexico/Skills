@@ -2,5 +2,6 @@
 
 - [Lean Manager: ¿Quién lidera la prueba en planta?](prueba-de-equipo-en-planta/SKILL.md) · **v0.1.0**. Compara la prueba del proveedor con un turno real antes de recomendar aceptación.
 - [Kanban: ¿Cambias el surtido o la ruta?](kanban-localizar-la-espera/SKILL.md) · **v0.1.0**. Separa alistamiento y traslado por turno antes de elegir qué cambiar.
+- [Lean Manager: Elegir qué verificar antes de una auditoría](elegir-verificacion-preauditoria/SKILL.md) · **v0.1.0**. Compara recuperar registros con observar el relevo de turno.
 
 Abre `SKILL.md` y empieza por el caso ficticio. [Licencia y aviso sin garantías](../LICENSE.md).
