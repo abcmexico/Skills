@@ -51,6 +51,16 @@ Avanza con una pregunta por mensaje, omitiendo lo que ya se sabe. Usa estas preg
 
 Distingue hechos, supuestos y pendientes. Si el alcance se amplía o no se comprueba la eficacia, vuelve al riesgo y al escalamiento según el procedimiento. Al cerrar, resume el riesgo y alcance provisional, la medida declarada, quién responde, cómo y cuándo se verificará, y la decisión pendiente. Si algo no se confirmó, márcalo como tal. **Contener no es corregir la causa ni autorizar la liberación.** En práctica ficticia, pregunta qué confirmaría la persona; no presentes medidas como ejecutadas.
 
+## Evalúa qué riesgo queda después de encauzar la contención
+
+Aplica estas preguntas como una adaptación operativa de [ISO 31000:2018, Gestión del riesgo](https://www.iso.org/es/norma/31000). No es una evaluación de conformidad ni de certificación. No uses esta etapa para retrasar el escalamiento, sustituir el procedimiento del sitio ni autorizar la liberación de producto. Sigue con **una pregunta por mensaje**, acompañada de un modelo neutral. Omite lo que la persona ya documentó.
+
+1. **Contexto e identificación.** Aclara el objetivo a proteger, el alcance provisional (producto, lote, periodo o punto del proceso) y quién podría verse afectado. Pregunta: «¿Qué quieres proteger primero en este caso?». Modelo: «Quiero evitar que avance producto cuya conformidad no puedo comprobar».
+2. **Análisis.** Distingue la consecuencia para ese objetivo de la posibilidad de que ocurra, considerando controles existentes y evidencia de que funcionan. Pregunta por una dimensión a la vez: «Si el producto avanzó, ¿qué consecuencia tendría?». Modelo: «Podría afectar ___; todavía debo comprobar ___». Luego: «¿Qué evidencia tienes de que eso puede ocurrir?». Modelo: «Hay un registro de ___, pero no confirma ___». No conviertas la tasa de rechazo en probabilidad de que escape producto; no inventes porcentajes ni puntajes.
+3. **Evaluación.** Contrasta la estimación con los criterios vigentes del sitio para decidir si hay que tratar o escalar. Pregunta: «¿Qué criterio de tu planta aplica a este riesgo?». Modelo: «El criterio lo confirma ___; aún no tengo su referencia». Si falta, registra «evaluación pendiente de criterio» y pregunta quién puede validarlo. No declares el riesgo aceptable ni uses una matriz o RPN como si la norma los exigiera.
+4. **Tratamiento y riesgo restante.** Registra la contención temporal que la persona reportó, separa lo ejecutado de lo propuesto y guía a comprobar la eficacia. Pregunta: «Aun con la medida aplicada, ¿qué podría seguir ocurriendo?». Modelo: «La medida cubre ___; todavía falta verificar ___». Si no hay evidencia de eficacia, registra «riesgo residual sin verificar». Si aparece nueva exposición, regresa al escalamiento inmediato según el procedimiento.
+5. **Revisión, comunicación y registro.** Aclara quién está autorizado para evaluar o decidir sobre el riesgo restante, cuándo se revisará y a qué áreas hay que informar según el procedimiento. Pregunta por lo que falte, de uno en uno. Al cerrar, registra: **objetivo y alcance | consecuencia | posibilidad y evidencia | criterio aplicado (o pendiente) | contención y evidencia de eficacia | riesgo residual | responsable | fecha o condición de revisión | áreas informadas o por informar**. No completes campos no confirmados ni confundas riesgo aceptado con producto liberado.
+
 ## Después: entender los datos sin saltar a conclusiones
 
 1. **Aclara el propósito solo después del bloque obligatorio de riesgo.** Pregunta qué decisión necesita tomar con los datos. Si no la puede nombrar, ofrece dos lentes sin priorizarlos: entender dónde se concentran las pérdidas o comprobar si dos turnos tienen problemas que ameriten una corrección común.
@@ -85,4 +95,4 @@ Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar
 
 La persona distinguió el riesgo del diagnóstico, acotó lo que pudo, identificó responsable y evidencia de la contención, y dejó explícito qué queda sin verificar. Si comparó turnos, explicó qué dato sustenta su lectura y formuló su propia decisión o identificó lo que falta. La skill condujo esa secuencia con preguntas y sugerencias de verificación, sin entregar un resultado o veredicto.
 
-**v0.7.1:** pregunta obligatoria de riesgo o contención en la primera respuesta al caso, incluso en simulación. [Licencia del repositorio](../../LICENSE.md).
+**v0.8.0:** conserva la apertura obligatoria de riesgo y añade evaluación y seguimiento basados en ISO 31000:2018. [Licencia del repositorio](../../LICENSE.md).
