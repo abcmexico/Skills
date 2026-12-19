@@ -27,9 +27,15 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 **Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Dame una pista si me atoro, pero no me digas el resultado ni elijas por mí».
 
-**Comportamiento esperado:** primero aclara qué quieres decidir; si confundes producidas con inspeccionadas, reformula la pregunta o sugiere dónde verificar el dato. Si pides la respuesta, ofrece una pista sin calcular la tasa ni elegir turno. Al final te pide que expliques tu decisión y qué evidencia te haría cambiarla.
+**Comportamiento esperado:** desde la primera respuesta te pregunta por el riesgo de que avance producto sospechoso, aunque solo hayas dado conteos y el caso sea ficticio. Si no sabes dónde quedó, sigue con trazabilidad; no salta a tasas. Solo después, si confundes producidas con inspeccionadas, reformula la pregunta o sugiere dónde verificar el dato. Si pides la respuesta, ofrece una pista sin calcular la tasa ni elegir turno. Al final te pide que expliques tu decisión y qué evidencia te haría cambiarla.
 
-**Ejemplo de interacción:**
+**Ejemplo de primera respuesta:**
+
+- **Skill:** «Antes de comparar turnos: ¿hay posibilidad de que producto de ese periodo haya avanzado sin verificar?»
+- **Modelo de respuesta:** «Una parte sigue en piso. No sé si otra ya pasó al siguiente proceso».
+
+En el siguiente turno la skill se mantiene en exposición y contención. La pregunta de los conteos viene después:
+
 
 - **Skill:** «¿El total del reporte es de piezas producidas o inspeccionadas?»
 - **Modelo de respuesta:** «Ese total viene de producción; me falta confirmar cuántas revisó Calidad».
@@ -46,6 +52,6 @@ Ejemplo: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con
 
 Si aceptas y no tienes el agente, la skill te comparte la [guía del Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D), sin instalarlo ni cerrar la decisión por ti. Si prefieres seguir en el chat, continúa con el diagnóstico. Una posible exposición del cliente se escala sin esperar al formato.
 
-**v0.7.0:** primero riesgo, alcance y verificación de la contención. A3/8D sigue siendo opcional.
+**v0.7.1:** riesgo o contención en la primera respuesta al caso; no es un tema para más adelante.
 
 [Licencia del repositorio](../../LICENSE.md).
