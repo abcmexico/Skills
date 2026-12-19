@@ -2,7 +2,7 @@
 
 ## Qué hace
 
-Guía una entrevista de **una pregunta a la vez**: aclara la decisión, valida qué se inspeccionó, separa conteos y tasas, y recomienda el siguiente paso solo hasta donde alcance la evidencia.
+Guía el análisis con **una pregunta a la vez** y pistas de menor a mayor ayuda. Facilita que tú compruebes los datos y formules tu decisión. No calcula la respuesta del caso, no elige turno y no revela una solución ni después de que lo intentes.
 
 Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida completa.
 
@@ -19,21 +19,16 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 ## Limitaciones
 
 - Las tasas iguales no prueban causas iguales. Si cambian producto, muestreo o criterio de inspección, describe cada muestra por separado; no clasifiques el desempeño del turno. Sin denominador válido, no calcules una tasa.
-- Usa solo datos autorizados o anonimizados. El resultado es un apoyo para revisar la decisión, no una aprobación ni una garantía.
+- Usa solo datos autorizados o anonimizados. No reemplaza el procedimiento de Calidad, no autoriza liberaciones y no completa datos faltantes.
 
 ## Ejemplo para probarla
 
 **Caso ficticio:** Turno A: 12 rechazos de 600 inspeccionadas; B: 4 de 200. Solo tienes una hora. ¿Investigas A o comparas defectos de ambos?
 
-**Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Espera mi decisión antes de mostrar la comprobación».
+**Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Dame una pista si me atoro, pero no me digas el resultado ni elijas por mí».
 
-<details>
-<summary>Ver resultado esperado</summary>
+**Comportamiento esperado:** primero aclara qué quieres decidir; si confundes producidas con inspeccionadas, reformula la pregunta o sugiere dónde verificar el dato. Si pides la respuesta, ofrece una pista sin calcular la tasa ni elegir turno. Al final te pide que expliques tu decisión y qué evidencia te haría cambiarla.
 
-2% y 2%; A concentra 12 de los 16 rechazos. Justifica la primera acción según el objetivo. Luego prueba dos variantes: productos con criterios distintos (tasas descriptivas, sin ranking de turnos) y denominador desconocido (sin tasa hasta verificar cuántas piezas se inspeccionaron).
-
-</details>
-
-**v0.2.0:** recorrido consultivo, validación de datos y escenarios con información incompleta.
+**v0.3.0:** pistas graduadas y cierre sin revelar respuestas.
 
 [Licencia del repositorio](../../LICENSE.md).
