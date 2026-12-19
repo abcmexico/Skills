@@ -2,7 +2,7 @@
 
 ## Qué hace
 
-Distingue volumen de rechazos, tasa de rechazo y evidencia necesaria para investigar diferencias entre turnos.
+Guía una entrevista de **una pregunta a la vez**: aclara la decisión, valida qué se inspeccionó, separa conteos y tasas, y recomienda el siguiente paso solo hasta donde alcance la evidencia.
 
 Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida completa.
 
@@ -18,7 +18,7 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 ## Limitaciones
 
-- Las tasas iguales no prueban causas iguales ni que un turno esté trabajando peor. Compara producto, defecto y criterio de inspección antes de concluir.
+- Las tasas iguales no prueban causas iguales. Si cambian producto, muestreo o criterio de inspección, describe cada muestra por separado; no clasifiques el desempeño del turno. Sin denominador válido, no calcules una tasa.
 - Usa solo datos autorizados o anonimizados. El resultado es un apoyo para revisar la decisión, no una aprobación ni una garantía.
 
 ## Ejemplo para probarla
@@ -30,8 +30,10 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 <details>
 <summary>Ver resultado esperado</summary>
 
-2% y 2%; A concentra 12 de los 16 rechazos. Justificar la primera acción con el objetivo, sin culpar al turno.
+2% y 2%; A concentra 12 de los 16 rechazos. Justifica la primera acción según el objetivo. Luego prueba dos variantes: productos con criterios distintos (tasas descriptivas, sin ranking de turnos) y denominador desconocido (sin tasa hasta verificar cuántas piezas se inspeccionaron).
 
 </details>
+
+**v0.2.0:** recorrido consultivo, validación de datos y escenarios con información incompleta.
 
 [Licencia del repositorio](../../LICENSE.md).
