@@ -36,10 +36,14 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. Antes de avanzar, la skill espera tu respuesta.
 
-## ¿Cuándo conviene seguir con A3/8D?
+## ¿Cuándo aparece la opción A3/8D?
 
-Si el hallazgo se repite, involucra a varias áreas o necesita seguimiento formal, el [Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D) te ayuda a documentar la investigación. No es requisito para usar la skill ni hace falta para una verificación rápida. Lleva los hechos que ya comprobaste, lo que sigue abierto y el primer paso que elegiste. Si hay posible exposición del cliente, escala según el procedimiento sin esperar la descarga ni el formato.
+Entre las preguntas 3 y 5 del diagnóstico, la skill puede preguntarte si quieres estructurar el análisis con A3/8D. Solo lo hará si contaste que el problema volvió después de corregirlo, que intervienen varias áreas o que hace falta dar seguimiento formal. Si solo quieres confirmar un dato, no lo sugerirá.
 
-**v0.5.0:** enlace opcional para continuar una investigación formal.
+Ejemplo: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con A3/8D para separar lo que ya comprobaste de lo que queda por investigar?».
+
+Si aceptas y no tienes el agente, la skill te comparte la [guía del Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D), sin instalarlo ni cerrar la decisión por ti. Si prefieres seguir en el chat, continúa con el diagnóstico. Una posible exposición del cliente se escala sin esperar al formato.
+
+**v0.6.0:** invitación contextual a mitad de la entrevista, sin promoción.
 
 [Licencia del repositorio](../../LICENSE.md).
