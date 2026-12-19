@@ -21,11 +21,24 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 - Una asociación entre lote y defectos no confirma causa ni permite liberar material. No sustituye la contención local.
 - Usa solo datos autorizados o anonimizados. El resultado es un apoyo para revisar la decisión, no una aprobación ni una garantía.
 
+## Cómo aplica ISO 31000
+
+Antes de elegir o recomendar, identifica qué podría quedar expuesto. Si hay un riesgo real urgente, la skill indica el escalamiento al responsable autorizado antes de continuar. Después contrasta consecuencia y posibilidad con el criterio aplicable. Si falta evidencia, deja el riesgo abierto y señala qué revisar, con quién y cuándo. Es una adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación.
+
 ## Ejemplo para probarla
 
 **Caso ficticio:** A con lote nuevo: 8/100; B con lote anterior: 1/100. Agrega A con lote anterior: 1/100, y B con lote nuevo: 7/100, con el mismo criterio de inspección.
 
 **Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Espera mi decisión antes de mostrar la comprobación».
+
+### Lo que debería preguntar
+
+- **Skill:** «¿Qué material sospechoso podría haber avanzado antes de detectar el defecto?»
+- **Ejemplo de respuesta:** «Puedo ubicar el lote nuevo en piso; aún no tengo el movimiento de almacén.»
+
+**Cómo saber si funcionó:** Prioriza trazabilidad y escalamiento antes de comparar causas.
+
+El ejemplo muestra cómo responder, no resuelve el caso. Si la evidencia no alcanza, la skill debe decir qué falta en vez de concluir que el riesgo está controlado.
 
 <details>
 <summary>Ver resultado esperado</summary>

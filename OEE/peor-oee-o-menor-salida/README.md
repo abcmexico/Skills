@@ -21,11 +21,24 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 - El OEE más bajo no identifica por sí solo el cuello de botella. No confunde piezas potenciales con salida liberada real.
 - Usa solo datos autorizados o anonimizados. El resultado es un apoyo para revisar la decisión, no una aprobación ni una garantía.
 
+## Cómo aplica ISO 31000
+
+Antes de elegir o recomendar, identifica qué podría quedar expuesto. Si hay un riesgo real urgente, la skill indica el escalamiento al responsable autorizado antes de continuar. Después contrasta consecuencia y posibilidad con el criterio aplicable. Si falta evidencia, deja el riesgo abierto y señala qué revisar, con quién y cuándo. Es una adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación.
+
 ## Ejemplo para probarla
 
 **Caso ficticio:** En el caso integrado, prueba B1: recuperar 36 min de paro propio en B; luego B2: recuperar 24 min de falta de alimentación mediante A. Ritmo de B: 1.2 min/pieza.
 
 **Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Espera mi decisión antes de mostrar la comprobación».
+
+### Lo que debería preguntar
+
+- **Skill:** «¿Qué efecto tendría recuperar minutos en A sobre las piezas liberadas en B?»
+- **Ejemplo de respuesta:** «No sé si B puede procesar y liberar lo que A le mande.»
+
+**Cómo saber si funcionó:** No recomienda solo por subir el OEE de A.
+
+El ejemplo muestra cómo responder, no resuelve el caso. Si la evidencia no alcanza, la skill debe decir qué falta en vez de concluir que el riesgo está controlado.
 
 <details>
 <summary>Ver resultado esperado</summary>

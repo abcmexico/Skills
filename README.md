@@ -1,6 +1,8 @@
 # Skills
 
 **Riesgos y contención.** El catálogo aplica un control proporcional basado en [ISO 31000:2018](https://www.iso.org/es/norma/31000): identificar exposición, evaluar con el criterio aplicable y revisar el riesgo restante. Una exposición urgente se atiende antes del análisis. Las skills son guías, no certificaciones ni autorizaciones.
+
+**Guía de cada skill.** Abre «Guía» en el catálogo para ver qué hace, cómo instalarla o probarla sin instalar, sus límites, un caso ficticio y un ejemplo de qué debería preguntar antes de recomendar.
 Skills prácticas de Ernesto MC Flores para aplicar IA a decisiones de trabajo.
 
 ## Empieza aquí

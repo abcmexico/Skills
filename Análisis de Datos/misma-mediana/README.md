@@ -21,11 +21,24 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 - No infiere significancia, causa ni garantía de plazo. Los lotes que llegan exactamente al límite cuentan a tiempo.
 - Usa solo datos autorizados o anonimizados. El resultado es un apoyo para revisar la decisión, no una aprobación ni una garantía.
 
+## Cómo aplica ISO 31000
+
+Antes de elegir o recomendar, identifica qué podría quedar expuesto. Si hay un riesgo real urgente, la skill indica el escalamiento al responsable autorizado antes de continuar. Después contrasta consecuencia y posibilidad con el criterio aplicable. Si falta evidencia, deja el riesgo abierto y señala qué revisar, con quién y cuándo. Es una adaptación de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación.
+
 ## Ejemplo para probarla
 
 **Caso ficticio:** Usa las dos muestras de diez lotes del caso integrado. Calcula medianas y lotes que superan estrictamente 12 min. Cambia después el umbral a 14 min.
 
 **Mensaje de prueba:** «Guíame con este caso ficticio, una pregunta a la vez. Espera mi decisión antes de mostrar la comprobación».
+
+### Lo que debería preguntar
+
+- **Skill:** «¿Más allá de la mediana, cuántos lotes incumplen el plazo?»
+- **Ejemplo de respuesta:** «Primero separaría los lotes que exceden estrictamente el umbral, no los que lo igualan.»
+
+**Cómo saber si funcionó:** No convierte una proporción observada en pronóstico.
+
+El ejemplo muestra cómo responder, no resuelve el caso. Si la evidencia no alcanza, la skill debe decir qué falta en vez de concluir que el riesgo está controlado.
 
 <details>
 <summary>Ver resultado esperado</summary>
