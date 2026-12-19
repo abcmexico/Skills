@@ -2,7 +2,7 @@
 
 ## Qué hace
 
-Guía el análisis con **una pregunta a la vez** y pistas de menor a mayor ayuda. Facilita que tú compruebes los datos y formules tu decisión. No calcula la respuesta del caso, no elige turno y no revela una solución ni después de que lo intentes.
+Guía el análisis con **una pregunta a la vez** y un ejemplo breve de cómo contestarla. Si te atoras, te da una pista más concreta. Facilita que tú compruebes los datos y formules tu decisión. No calcula la respuesta del caso, no elige turno y no revela una solución ni después de que lo intentes.
 
 Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida completa.
 
@@ -29,6 +29,13 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 **Comportamiento esperado:** primero aclara qué quieres decidir; si confundes producidas con inspeccionadas, reformula la pregunta o sugiere dónde verificar el dato. Si pides la respuesta, ofrece una pista sin calcular la tasa ni elegir turno. Al final te pide que expliques tu decisión y qué evidencia te haría cambiarla.
 
-**v0.3.0:** pistas graduadas y cierre sin revelar respuestas.
+**Ejemplo de interacción:**
+
+- **Skill:** «¿El total del reporte es de piezas producidas o inspeccionadas?»
+- **Modelo de respuesta:** «Ese total viene de producción; me falta confirmar cuántas revisó Calidad».
+
+La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. Antes de avanzar, la skill espera tu respuesta.
+
+**v0.4.0:** ejemplos de respuesta y pistas, sin mostrar la solución.
 
 [Licencia del repositorio](../../LICENSE.md).
