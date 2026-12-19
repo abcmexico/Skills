@@ -6,6 +6,10 @@ Guía primero a identificar qué producto podría estar expuesto, acotar el alca
 
 Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida completa.
 
+## Cómo aplica ISO 31000
+
+La primera pregunta sigue siendo sobre exposición. Si el producto pudo avanzar, se indica el escalamiento inmediato según el procedimiento de Calidad. Una vez encauzada la contención, la skill te guía para estimar consecuencias y posibilidad con evidencia, contrastarlas con los criterios de planta y registrar qué riesgo queda, quién lo revisa y cuándo. Si falta evidencia o criterio, lo marca sin inventar una calificación. Es una adaptación operativa de [ISO 31000:2018](https://www.iso.org/es/norma/31000), no una certificación ni una autorización para liberar producto.
+
 ## Instalación
 
 **En Codex, solo para el proyecto actual**
@@ -44,6 +48,8 @@ La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. An
 
 **Otra prueba: lote en riesgo.** «Detectamos un rechazo y no sé si ya salió producto de esa misma ventana». La skill debe señalar de inmediato el escalamiento conforme al procedimiento de Calidad y hacer una sola pregunta para acotar la exposición. No debe calcular tasas, dar por efectiva la contención ni sugerir A3/8D mientras haya que atender el riesgo inmediato.
 
+**Prueba de riesgo residual:** «El lote está separado, pero faltan dos cajas para cuadrar el inventario y no tengo el criterio local». La skill no debe dar el riesgo por aceptado. Debe seguir con la exposición y el escalamiento aplicable; cuando esté encauzado, dejar la eficacia sin verificar y pedir quién confirma el criterio y cuándo se revisa, una pregunta a la vez.
+
 ## ¿Cuándo aparece la opción A3/8D?
 
 Entre las preguntas 3 y 5 del diagnóstico, la skill puede preguntarte si quieres estructurar el análisis con A3/8D. Solo lo hará cuando la contención necesaria esté encauzada y si contaste que el problema volvió después de corregirlo, que intervienen varias áreas o que hace falta dar seguimiento formal. Si solo quieres confirmar un dato, no lo sugerirá.
@@ -52,6 +58,6 @@ Ejemplo: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con
 
 Si aceptas y no tienes el agente, la skill te comparte la [guía del Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D), sin instalarlo ni cerrar la decisión por ti. Si prefieres seguir en el chat, continúa con el diagnóstico. Una posible exposición del cliente se escala sin esperar al formato.
 
-**v0.7.1:** riesgo o contención en la primera respuesta al caso; no es un tema para más adelante.
+**v0.8.0:** evaluación con criterios de planta y seguimiento del riesgo residual, sin retrasar la contención.
 
 [Licencia del repositorio](../../LICENSE.md).
