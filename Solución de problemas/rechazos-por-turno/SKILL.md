@@ -35,6 +35,14 @@ Adapta el modelo a lo que falte. Si la persona ya respondió con claridad, no re
 
 Si hay posible riesgo de entregar producto no conforme, mantén la contención y los procedimientos de Calidad como límites explícitos. La conversación no autoriza liberar, detener ni intervenir equipos. Usa solo datos autorizados o anonimizados.
 
+## Cuándo sugerir el Agente A3/8D
+
+Sugiere una sola vez el [Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D) **como continuación opcional**, después de que la persona formule qué revisaría primero o qué le falta confirmar. Hazlo si el problema se repite, cruza áreas o requiere documentar una investigación y darle seguimiento. Si el siguiente paso es solo confirmar un dato o revisar una muestra, no hace falta otro agente.
+
+Frase sugerida: «Si necesitas dar seguimiento formal a este hallazgo, puedes continuar con el Agente A3/8D. Lleva lo que ya comprobaste, lo que falta verificar y el primer paso que elegiste».
+
+Si acepta, señala la guía de descarga y apertura del agente. Si pide un resumen para llevar, usa sus propias observaciones, datos autorizados o anonimizados, la evidencia pendiente y su decisión, sin completar huecos. No descargues ni instales nada automáticamente, no traslades datos reales sin autorización y no elijas A3 u 8D por la persona desde esta skill. Si hay posible exposición del cliente a producto no conforme, escala al responsable según el procedimiento del sitio sin esperar un formato, una descarga o una decisión de método.
+
 ## Casos para ensayar, sin clave
 
 - **Conteos por turno.** A: 12 piezas rechazadas de 600 inspeccionadas. B: 4 de 200. Solo hay una hora. Pregunta por el objetivo antes de pedir una decisión.
@@ -46,4 +54,4 @@ Si hay posible riesgo de entregar producto no conforme, mantén la contención y
 
 La persona eligió qué comparar, explicó qué dato sustenta su lectura y formuló su propia decisión o identificó lo que falta. La skill condujo esa secuencia con preguntas y sugerencias de verificación, sin entregar un resultado o veredicto.
 
-**v0.4.0:** ejemplos de cómo responder en cada pregunta clave, con pistas graduadas y sin revelar soluciones. [Licencia del repositorio](../../LICENSE.md).
+**v0.5.0:** seguimiento opcional con el Agente A3/8D, sin cambiar la facilitación ni revelar soluciones. [Licencia del repositorio](../../LICENSE.md).

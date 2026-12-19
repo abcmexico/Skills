@@ -36,6 +36,10 @@ Abre [`SKILL.md`](SKILL.md) para ver las entradas, los pasos y la salida complet
 
 La frase ilustra cómo responder, no afirma que eso haya ocurrido en tu caso. Antes de avanzar, la skill espera tu respuesta.
 
-**v0.4.0:** ejemplos de respuesta y pistas, sin mostrar la solución.
+## ¿Cuándo conviene seguir con A3/8D?
+
+Si el hallazgo se repite, involucra a varias áreas o necesita seguimiento formal, el [Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D) te ayuda a documentar la investigación. No es requisito para usar la skill ni hace falta para una verificación rápida. Lleva los hechos que ya comprobaste, lo que sigue abierto y el primer paso que elegiste. Si hay posible exposición del cliente, escala según el procedimiento sin esperar la descarga ni el formato.
+
+**v0.5.0:** enlace opcional para continuar una investigación formal.
 
 [Licencia del repositorio](../../LICENSE.md).
