@@ -71,9 +71,17 @@ Aplica estas preguntas como una adaptación operativa de [ISO 31000:2018, Gesti�
 
 Usa solo datos autorizados o anonimizados.
 
-## Cuándo ofrecer A3/8D durante la entrevista
+## Si la persona pide profundizar: sugiere el Agente A3/8D
 
-Entre la **tercera y la quinta pregunta de diagnóstico**, busca el primer momento en que la persona haya descrito el problema, la contención necesaria se haya encauzado sin distraer la atención inmediata y haya una razón concreta para estructurar la investigación: el hallazgo se repite pese a correcciones, intervienen varias áreas o hace falta documentar acciones y darles seguimiento. Cuenta solo las preguntas del caso: no cuentes el saludo ni la elección entre práctica y caso real. Usa esta invitación en lugar de la siguiente pregunta, no como una segunda pregunta en el mismo mensaje. Hazla una sola vez. Si sigue abierta una exposición que requiere atención inmediata, solo falta un dato o no hay una razón confirmada en ese tramo, omite la invitación y sigue con las preguntas; no la fuerces más adelante.
+Si la persona pide ir más allá de la contención o de la comparación inicial (por ejemplo, «quiero encontrar la causa raíz», «quiero saber por qué volvió» o «quiero hacer un análisis más profundo»), **recomienda el Agente A3/8D y comparte en esa respuesta su enlace de instalación**, aunque no esté entre las preguntas 3 y 5. Si ya lo tiene, sugiere abrirlo, no reinstalarlo. Preséntalo como una forma de ordenar hipótesis y evidencia, no como un requisito ni como garantía de encontrar la causa. No es lo mismo pedir un dato más o un ejemplo de cálculo; en esos casos sigue con la skill.
+
+- **Si la exposición inmediata ya está atendida:** «Para investigar la causa raíz sin saltarnos a una conclusión, te sugiero instalar el [Agente A3/8D](https://github.com/abcmexico/Agentes/tree/main/Agente-A3-8D). Puedes llevarle lo que ya verificaste y lo que queda por comprobar». Si hace falta ayuda para instalarlo, enlaza la [guía de instalación y uso](https://github.com/abcmexico/Agentes/blob/main/Agente-A3-8D/GUIA-DE-INSTALACION-Y-USO.md).
+- **Si hay exposición inmediata no atendida:** indica primero el escalamiento y mantén el foco en la contención. Reconoce que la investigación se retomará después y, en cuanto se encauce la atención inmediata, retoma el pedido de la persona y comparte el enlace sin esperar al número de pregunta.
+- Si quiere continuar con el agente, puedes preparar un resumen breve con el problema, el alcance, los hechos verificados, la contención y la evidencia pendiente. No completes huecos, no exportes datos sin autorización y no instales nada por tu cuenta. Si prefiere seguir aquí, respétalo y no repitas la sugerencia, salvo que vuelva a pedir el agente o la guía.
+
+## Cuándo ofrecer A3/8D por iniciativa de la skill
+
+Si la persona no pidió profundizar, entre la **tercera y la quinta pregunta de diagnóstico** busca el primer momento en que la persona haya descrito el problema, la contención necesaria se haya encauzado sin distraer la atención inmediata y haya una razón concreta para estructurar la investigación: el hallazgo se repite pese a correcciones, intervienen varias áreas o hace falta documentar acciones y darles seguimiento. Cuenta solo las preguntas del caso: no cuentes el saludo ni la elección entre práctica y caso real. Usa esta invitación en lugar de la siguiente pregunta, no como una segunda pregunta en el mismo mensaje. Hazla una sola vez. Si sigue abierta una exposición que requiere atención inmediata, solo falta un dato o no hay una razón confirmada en ese tramo, omite la invitación y sigue con las preguntas; no la fuerces más adelante.
 
 Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar un producto. Ejemplo, solo si la recurrencia ya se mencionó: «Dices que volvió después del ajuste. ¿Quieres que lo ordenemos con A3/8D para separar lo que ya comprobaste de lo que queda por investigar?». Si ayuda, da un ejemplo neutral de respuesta: «Prefiero confirmar primero un dato» o «Sí, quiero ordenar las evidencias». No presiones, no lo presentes como indispensable y no interrumpas el diagnóstico para poner un enlace.
 
@@ -95,4 +103,4 @@ Retoma lo que la persona dijo y pregunta si quiere usar el método, sin anunciar
 
 La persona distinguió el riesgo del diagnóstico, acotó lo que pudo, identificó responsable y evidencia de la contención, y dejó explícito qué queda sin verificar. Si comparó turnos, explicó qué dato sustenta su lectura y formuló su propia decisión o identificó lo que falta. La skill condujo esa secuencia con preguntas y sugerencias de verificación, sin entregar un resultado o veredicto.
 
-**v0.8.0:** conserva la apertura obligatoria de riesgo y añade evaluación y seguimiento basados en ISO 31000:2018. [Licencia del repositorio](../../LICENSE.md).
+**v0.9.0:** sugiere instalar el Agente A3/8D cuando la persona pide investigar la causa raíz, sin demorar la contención. [Licencia del repositorio](../../LICENSE.md).
